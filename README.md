@@ -3055,49 +3055,6 @@ proyecto/
 
 ---
 
-# 40. 🎯 EJERCICIOS PRÁCTICOS
-
-## 🟢 Nivel principiante
-
-- [ ] Mostrar Hola Mundo.
-- [ ] Crear variables de diferentes tipos.
-- [ ] Utilizar operadores aritméticos.
-- [ ] Crear una calculadora.
-- [ ] Comprobar si un número es par.
-- [ ] Calcular el promedio de tres notas.
-- [ ] Crear un conversor de temperatura.
-- [ ] Utilizar if, elif y else.
-- [ ] Crear un contador con while.
-- [ ] Mostrar tablas de multiplicar.
-
-## 🟡 Nivel intermedio
-
-- [ ] Crear funciones con parámetros.
-- [ ] Crear funciones con return.
-- [ ] Utilizar *args y **kwargs.
-- [ ] Crear un gestor de listas.
-- [ ] Crear un sistema de inventario.
-- [ ] Leer y escribir archivos.
-- [ ] Utilizar diccionarios.
-- [ ] Crear un sistema de usuarios.
-- [ ] Crear módulos propios.
-- [ ] Manejar excepciones.
-- [ ] Crear clases y objetos.
-- [ ] Trabajar con SQLite.
-
-## 🔴 Nivel avanzado
-
-- [ ] Crear un decorador.
-- [ ] Crear un generador.
-- [ ] Implementar iteradores.
-- [ ] Crear una API REST.
-- [ ] Crear una aplicación asíncrona.
-- [ ] Utilizar multiprocessing.
-- [ ] Crear pruebas automatizadas.
-- [ ] Analizar rendimiento.
-- [ ] Diseñar una aplicación modular.
-- [ ] Crear un proyecto completo.
-
 ---
 
 # 📚 RECURSOS OFICIALES
