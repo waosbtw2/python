@@ -1,6 +1,6 @@
 # <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" align="absmiddle" alt="Python" /> PYTHON 
 
-### From Zero to Advanced | Manual de programación en español
+###  | Manual de programación en español
 
 <div align="center">
 
