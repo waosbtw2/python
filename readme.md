@@ -1548,6 +1548,6 @@ Para consolidar lo aprendido, practica resolviendo problemas progresivos desde l
 
 **PYTHON COMPLETE EDUCATIONAL DOCUMENTATION**
 
-`[ SYSTEM STATUS: LEARNING MODE ]`
+`[ SYSTEM STATUS: OK ]`
 
 </div>
