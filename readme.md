@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050014,50:306998,100:FFD43B&height=200&section=header&text=PYTHON%20GUIDE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THE%20COMPLETE%20PROGRAMMING%20MANUAL&descSize=15&descAlignY=60" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050014,50:306998,100:FFD43B&height=200&section=header&text=PYTHON%20GUIDE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=owo%20owo%20PROGRAMMING%20MANUAL&descSize=15&descAlignY=60" width="100%">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=FFD43B&center=true&vCenter=true&width=650&lines=Understand+Python+from+the+inside;Learn+how+memory+and+variables+work;Functions+%7C+Classes+%7C+Algorithms;From+Beginner+to+Advanced"/>
 
