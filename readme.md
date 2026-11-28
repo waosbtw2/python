@@ -1,4 +1,4 @@
-# <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" align="absmiddle" alt="Python" /> PYTHON — COMPLETE PROGRAMMING GUIDE
+# <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" align="absmiddle" alt="Python" /> PYTHON 
 
 ### From Zero to Advanced | Manual de programación en español
 
